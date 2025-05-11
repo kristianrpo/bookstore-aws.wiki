@@ -20,10 +20,6 @@ The project was developed by:
 
 ### Additional Pages
 - [Diagrams][4]
-- [Design decision][5]
-- [Components description][6]
-- [Testing and integration][7]
-- [System performance analysis][8]
 
 [1]: https://github.com/SaraCmque
 [2]: https://github.com/kristianrpo
