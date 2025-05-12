@@ -56,4 +56,26 @@ The **Frontend** is the user-facing component of the platform, responsible for d
 
 It is important to show the use of different technologies thanks to the distributed system (Nextjs, Javascript, Flask, Python...).
 
+# 4. AWS services
+To support the application's scalability, reliability, and high availability, several **AWS** services are integrated into the architecture. These services provide essential infrastructure components for networking, storage, and database management, ensuring the application can handle varying levels of traffic while maintaining performance and data integrity.
 
+## 4.1. **Elastic IP (EIP)**  
+- **Purpose:** Provides a static, public IP address that can be associated with the application's domain name for consistent access.  
+- **Use Case:** Allows the application to have a fixed IP, simplifying DNS management and ensuring uninterrupted access even during instance restarts.  
+
+## 4.2. **Elastic Load Balancer (ELB)**  
+- **Purpose:** Distributes incoming traffic across multiple instances to improve fault tolerance and scalability.  
+- **Use Case (Objective 2):** Utilized in combination with **Auto-Scaling** to manage load distribution for the monolithic application in VMs, reducing the risk of downtime and improving response times.  
+
+## 4.3. **Auto-Scaling**  
+- **Purpose:** Automatically adjusts the number of EC2 instances based on traffic and resource usage, ensuring the application remains responsive during high load.  
+- **Use Case:** Automatically adds or removes instances from the ELB target group based on predefined scaling policies.  
+
+## 4.4. **Elastic File System (EFS)**  
+- **Purpose:** Provides a scalable, fully managed NFS (Network File System) for storing book images and other static assets.  
+- **Use Case:** Shared file storage for the frontend and backend instances, allowing multiple instances to access the same set of image files consistently.  
+
+## 4.5. **Amazon RDS (Aurora MySQL)**  
+- **Purpose:** Managed relational database service providing automated backups, high availability, and scalability.  
+- **Use Case:** Stores persistent data for books, users, orders, and other platform entities, ensuring data consistency and durability.  
+- **Advantages:** Automated maintenance, multi-AZ (availability zone) support, and built-in security features like encryption and IAM integration.  
