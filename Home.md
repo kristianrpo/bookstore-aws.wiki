@@ -20,10 +20,12 @@ The project was developed by:
 
 ### Additional Pages
 - [Diagrams][4]
+- [Components description][5]
 
 [1]: https://github.com/SaraCmque
 [2]: https://github.com/kristianrpo
 [3]: https://github.com/EvelynZapata20
 [4]: https://github.com/kristianrpo/bookstore-aws/wiki/Diagrams
+[5]: https://github.com/kristianrpo/mom-grpc-microservices/wiki/Components-description
 
 
