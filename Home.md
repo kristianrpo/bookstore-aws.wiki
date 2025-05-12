@@ -26,6 +26,6 @@ The project was developed by:
 [2]: https://github.com/kristianrpo
 [3]: https://github.com/EvelynZapata20
 [4]: https://github.com/kristianrpo/bookstore-aws/wiki/Diagrams
-[5]: https://github.com/kristianrpo/mom-grpc-microservices/wiki/Components-description
+[5]: https://github.com/kristianrpo/bookstore-aws/wiki/Components-description
 
 
