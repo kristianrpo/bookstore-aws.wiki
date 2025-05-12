@@ -28,3 +28,32 @@ Manages all aspects of order processing, including payment, delivery, and purcha
 - **Purchase:** Allows user to buy books.
 - **Payment:** Allows user to have an invoice of the payment.
 - **Delivery:** Allows assign deliveries.
+
+# 2. Monolith Application
+A **Monolith** refers to the initial application provided as part of the project initiative, where all functionalities are consolidated into a single instance and executed as a single process. This approach contrasts with microservices, which separate different functionalities into independent services for better scalability and maintainability.
+
+## 2.1. Monolith in Objective #1 and Objective #2
+### 2.1.1. Objective 1 - Self-Contained Monolith
+- **Processing and Storage Together:** In this configuration, the monolithic application handles both the data processing and data storage within the same instance.  
+- **Single Process Execution:** All business logic, API endpoints, database management, and static file serving occur within a single runtime environment.  
+- **Advantages:** Simplicity in deployment and lower initial infrastructure costs.  
+- **Challenges:** Limited scalability, potential single point of failure, and difficulty in isolating issues.  
+
+### 2.1.1. Objective 2 - Decoupled Monolith
+- **Separated Storage:** In this phase, the monolithic application continues to handle all processing within a single instance, but the data storage is externalized to AWS-managed services, such as:  
+  - **Aurora RDS (MySQL)** for relational data storage.  
+  - **EFS (NFS)** for shared file storage.  
+- **Improved Scalability:** Offloading data storage to managed services reduces the load on the application instance, allowing for better performance and reliability.  
+- **Challenges:** Still maintains a single processing bottleneck, making it less resilient to high traffic or complex workloads. 
+
+# 3. Frontend Application
+The **Frontend** is the user-facing component of the platform, responsible for delivering a seamless and interactive user experience. It acts as the visual layer that interacts with the underlying **microservices**, effectively separating the presentation logic from the backend business logic. This approach ensures a clean separation of responsibilities, improving scalability, maintainability, and user experience.
+- Built using **Next.js**, a popular **React** framework that provides server-side rendering (SSR), static site generation (SSG), and powerful routing capabilities.  
+- **Separation of Concerns:** Isolates the UI logic from backend processing, reducing complexity and promoting a cleaner architecture.  
+- **Efficient Data Fetching:** Uses server-side API routes to communicate with individual microservices for authentication, book management, and order processing.  
+- **High Performance:** Leverages **Next.js** for optimized page loads, improved SEO, and better user engagement.  
+- **Scalable Design:** Easily integrates with additional microservices as the platform grows, without disrupting the frontend codebase.  
+
+It is important to show the use of different technologies thanks to the distributed system (Nextjs, Javascript, Flask, Python...).
+
+
