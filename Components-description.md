@@ -25,6 +25,6 @@ Manages the lifecycle of books on the platform, including listing, creation, mod
 
 ## 1.3. Order Microservice
 Manages all aspects of order processing, including payment, delivery, and purchase history for books on the platform.
-- ** Purchase: ** Allows user to buy books.
-- ** Payment: ** Allows user to have an invoice of the payment.
-- ** Delivery: ** Allows assign deliveries.
+- **Purchase:** Allows user to buy books.
+- **Payment:** Allows user to have an invoice of the payment.
+- **Delivery:** Allows assign deliveries.
