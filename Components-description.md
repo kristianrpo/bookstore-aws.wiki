@@ -79,3 +79,11 @@ To support the application's scalability, reliability, and high availability, se
 - **Purpose:** Managed relational database service providing automated backups, high availability, and scalability.  
 - **Use Case:** Stores persistent data for books, users, orders, and other platform entities, ensuring data consistency and durability.  
 - **Advantages:** Automated maintenance, multi-AZ (availability zone) support, and built-in security features like encryption and IAM integration.  
+
+# 5. NGINX Reverse Proxy
+The application uses **NGINX** as a **reverse proxy** to efficiently manage incoming HTTP/HTTPS traffic, ensuring secure, scalable, and flexible routing to the appropriate backend services. This setup is critical for managing the various components of the application, including monolithic instances and microservices.
+
+- An **SSL certificate** is installed on the NGINX server, enabling secure HTTPS communication over port **443**.
+- **/objective1/** - Routes traffic to the **Monolith** instance for **Objective 1**, where both processing and storage are contained within the same server.  
+- **/objective2/** - Directs requests to the **Elastic Load Balancer (ELB)** for **Objective 2**, which manages a decoupled monolith with external storage (RDS, EFS).  
+- **/objective3/** - Forwards traffic to the Docker Swarm cluster for **Objective 3**, which consists of independently scalable microservices.  
